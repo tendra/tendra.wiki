@@ -1,5 +1,3 @@
-# Roadmap
-
 Please add stuff here as you notice it, and especially if you've done it.
 
 - Modern APIs
