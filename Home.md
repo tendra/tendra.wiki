@@ -1,1 +1,12 @@
-Welcome to the tendra wiki!
+# TenDRA
+
+TenDRA is a C and C++ compiler. This wiki is for informal content.
+
+- [About](About)
+- [How you can help](Help)
+
+Documentation:
+- [Manpages](http://www.tendra.org/man)
+- [User guides](http://www.tendra.org/docs)
+- [Academic papers](http://www.tendra.org/papers)
+- [Technical reports](http://www.tendra.org/reports)
