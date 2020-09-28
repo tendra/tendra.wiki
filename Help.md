@@ -1,6 +1,6 @@
 # TenDRA: What do we need help with?
 
-See [Roadmap](Roadmap) for a quick overview.
+See [Roadmap](Roadmap) for a quick overview, and the [good first issue](https://github.com/tendra/tendra/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) open issues.
 
 Here are the big areas:
 
