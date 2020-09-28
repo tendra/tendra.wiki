@@ -1,5 +1,3 @@
-# TenDRA
-
 TenDRA is a C and C++ compiler. This wiki is for informal content.
 
 - [About](About)
