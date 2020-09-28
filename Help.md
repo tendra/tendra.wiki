@@ -1,5 +1,7 @@
 # TenDRA: What do we need help with?
 
+See [Roadmap](Roadmap) for a quick overview.
+
 Here are the big areas:
 
 - **Generally just making things work again**  
