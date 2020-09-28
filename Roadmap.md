@@ -24,5 +24,5 @@ Please add stuff here as you notice it, and especially if you've done it.
   - [ ] wasm
 
 - Merging over code from branches:
- - [ ] `tendra4minix`
- - [ ] `ten15.org`
+  - [ ] `tendra4minix`
+  - [ ] `ten15.org`
