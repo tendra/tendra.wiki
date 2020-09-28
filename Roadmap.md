@@ -18,7 +18,11 @@ Please add stuff here as you notice it, and especially if you've done it.
   - [ ] FreeBSD/i386: Currently up to 10.4
   - [ ] FreeBSD/amd64 multilibs
 
-- target architectures:
+- Target architectures:
   - [ ] amd64 (special because 32-bit x86 is there already)
   - [ ] llvm
   - [ ] wasm
+
+- Merging over code from branches:
+ - [ ] `tendra4minix`
+ - [ ] `ten15.org`
