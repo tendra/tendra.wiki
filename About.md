@@ -1,5 +1,3 @@
-# About
-
 TenDRA is a compiler framework for _architecture neutral_
 representation of compiled programs. It provides a C and C++
 front-end. Original development was undertaken under
