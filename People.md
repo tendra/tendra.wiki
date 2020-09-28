@@ -106,8 +106,8 @@ opensource in 1998.
 - Nick Howden — C checker
 - David Hutchison — Various installers  
  `djch`
-- John MacCallum
-- `john` — 68ktrans, alphatrans, API work, powertrans, sparctrans
+- John MacCallum — 68ktrans, alphatrans, API work, powertrans, sparctrans  
+  `john`
 - Nic Peeling — Project manager
 - Sally Rees — API work
 - R. R. Rowlingson — ANDF FAQ
