@@ -43,8 +43,28 @@ People who undertook work in other forks from the original
 DERA 4.1.2 release, whose work has been merged into
 `tendra.org`'s code.
 
-- `tendra.org` — Previously at `http://www.ten15.org/`, now defunct.
-- `tendra4minix` — TenDRA C/C++ for MINIX: http://tendra4minix.sourceforge.net/
+`ten15.org` — Previously at `http://www.ten15.org/`, now defunct.
+
+- Boris Popov <bp@freebsd.org>  
+  `bp`
+- Munish Chopra <mchopra@engmail.uwaterloo.ca>  
+  `mchopra`
+- Daniel Gustafson <daniel@hobbit.se>  
+  `dege`
+- Maxim Reznik <reznik@adacore.com> — ADA Producer  
+  `maxr`
+- Amos B. Haven `<nonce@ten15.org>`  
+  `nonce`
+- Andry Ogorodnik <ogorodnik@adacore.com>  
+  `ogorod`
+- Stefan Farfeleder <stefanf@freebsd.org> — FreeBSD support, C99 language features  
+  `stefanf`
+- Amar Takhar <verm@darkbeer.org>  
+  `verm`
+
+`tendra4minix` — TenDRA C/C++ for MINIX: http://tendra4minix.sourceforge.net/
+
+- Jose Juan Mendoza Rodriguez <josejuanmr@users.sourceforge.net>
 
 These are currently branches.
 
