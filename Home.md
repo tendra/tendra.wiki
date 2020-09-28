@@ -3,7 +3,7 @@
 TenDRA is a C and C++ compiler. This wiki is for informal content.
 
 - [About](About)
-- [How you can help](Help)
+- [How to help](Help)
 
 Documentation:
 - [Manpages](http://www.tendra.org/man)
