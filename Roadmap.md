@@ -8,6 +8,9 @@ Please add stuff here as you notice it, and especially if you've done it.
   - [ ] `bool`: #73
   - [x] `//` comments: #38
   - [x] variadic macros: #23
+  - [ ] compound literals
+  - [ ] VLAs
+  - [ ] inline variable declarations
 
 - libc support for modern versions
   [x] glibc 2.31, 2.31
@@ -19,6 +22,8 @@ Please add stuff here as you notice it, and especially if you've done it.
   - [ ] FreeBSD/amd64 multilibs
 
 - Target architectures:
+  - [x] remove per-OS trans binaries, move all flags to runtime
+  - [x] build codegen for all architectures
   - [ ] amd64 (special because 32-bit x86 is there already)
   - [ ] llvm
   - [ ] wasm
