@@ -149,7 +149,7 @@ We don't have any of the code for these tools.
 
 - François de Ferrière — ANC, AVS  
 - Frédéric Broustaut — AVS  
-- Christian Fabre — &avs;  
+- Christian Fabre — AVS  
 - Éric Ivanov — AVS  
 - Mauro Fiorentini — AVS  
 - Stavros Macrakis — Technical reports  
@@ -160,5 +160,5 @@ We don't have any of the code for these tools.
 
 ### DDC-I <!-- TODO: right? -->
 
-- Jens-Ulrik Toft — &andf; Semantics  
+- Jens-Ulrik Toft — ANDF Semantics  
 - Jørgen Bundgaard — Ada 95 Producer  
