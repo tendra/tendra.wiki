@@ -12,6 +12,9 @@ Please add stuff here as you notice it, and especially if you've done it.
   - [ ] VLAs
   - [ ] inline variable declarations
 
+- C++ language
+  - [ ] C++03 value initialization
+
 - libc support for modern versions
   [x] glibc 2.31, 2.31
 
