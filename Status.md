@@ -1,5 +1,7 @@
 # Status
 
+See [Porting TenDRA to Different Operating Systems](http://www.tendra.org/osdep-porting) for guidance on what's involved for adding support for new platforms.
+
 ## Languages
 
 |Language|Status|
