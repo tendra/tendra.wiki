@@ -17,7 +17,7 @@ Please add stuff here as you notice it, and especially if you've done it.
   - [ ] C++03 value initialization
 
 - libc support for modern versions
-  [x] glibc 2.31, 2.31
+  - [x] glibc 2.31, 2.31
 
 - OS porting
   - [x] Linux/amd64 multilibs
