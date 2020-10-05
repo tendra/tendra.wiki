@@ -1,4 +1,5 @@
-Please add stuff here as you notice it, and especially if you've done it.
+Please add stuff here as you notice it, and especially if you've done it.  
+[Status](Status) lists currently supported things.
 
 - Modern APIs
   - [x] C99
