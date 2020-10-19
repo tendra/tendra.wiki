@@ -4,8 +4,7 @@
 - *Number of bits in each integer type,* and the bounds for their ranges.  
   Defined in a .pf configuration file.
   See [Portability Table](http://www.tendra.org/tdfc2-config/#S5.1) and [tdfc2portability(5)](http://www.tendra.org/tdfc2portability.5/)
-- *Source character set to execution character set mapping*  
-  (these needn't be the same!)
+- *Source character set to execution character set mapping* (these needn't be the same!)  
   Defined in a .map configuration file.
   See [tdfc2charset(5)](http://www.tendra.org/tdfc2charset.5/)
 - *Language dialect options* (mostly about syntax).  
