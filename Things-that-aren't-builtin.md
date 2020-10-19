@@ -9,7 +9,8 @@
   Defined in a .map configuration file.
   See [tdfc2charset(5)](http://www.tendra.org/tdfc2charset.5/)
 - *Language dialect options* (mostly about syntax).  
-  Controlled by pragmas prepended from a header.- *Types for integer literals*
+  Controlled by pragmas prepended from a header.
+- *Types for integer literals*  
    See [Specifying integer literal types](http://www.tendra.org/tdfc2-config/#S5.2).
 - *Type promotion*  
   See [Integer promotion rules](http://www.tendra.org/tdfc2-tchk/#S2.1)
