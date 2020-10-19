@@ -65,7 +65,7 @@ You can run all these by hand, there's nothing special about tcc running them fo
 - trans.x86 translates hello.t to assembly (in this case, 32-bit x86)
 - the system's as(1) and ld(1) are per usual
 
-tdfc2, tld and trans.x86 are all being passed a bunch of options, so let's look at those.
+tdfc2, tld and trans.x86 are all being passed a bunch of options.
 You can pass options to the C compler by `tcc -Wc,...` much in the same way that `tcc -Wl,...`
 will pass options to ld.
 
