@@ -1,7 +1,8 @@
-
-# Things you would expect to be built in, but aren't
+Things you might expect to be hardcoded in the source, but aren't.  
+These are all configurable at runtime.
 
 - *Number of bits in each integer type,* and the bounds for their ranges.  
+  (I don't mean the header <limits.h>, I mean the compiler itself)  
   Defined in a .pf configuration file.
   See [Portability Table](http://www.tendra.org/tdfc2-config/#S5.1) and [tdfc2portability(5)](http://www.tendra.org/tdfc2portability.5/)
 - *Source character set to execution character set mapping* (these needn't be the same!)  
