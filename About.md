@@ -48,7 +48,7 @@ See the <a href="#">Status page</a> for supported platforms and features.
 
 Getting your feet wet is pretty easy;
 [check out the code](https://github.com/tendra/tendra/blob/main/),
-come and find us on IRC (`#tendra` on [Freenode](https://freenode.net/)),
+come and find us on IRC (`#tendra` on [Libera Chat](https://libera.chat/)),
 and discuss development suggestions [on open issues](https://github.com/tendra/tendra/issues).
 
 See the [Help](Help) page especially. Thank you!
