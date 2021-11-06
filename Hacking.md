@@ -10,7 +10,7 @@ The first place to start is the [Developer Orientation](http://www.tendra.org/de
 
 ### Remaking Lexer/Parser After Changing SID/ACT Files
 
-After changing any SID/ACT files in the front end, you will need to run the `regen` target in the `syntax` directory containing the modified SID/ACT file. For instance, if you modified `syntax.sid` for C, then you would need to run 
+After changing any SID/ACT files in the front end, you will need to run the `regen` target in the `syntax` directory containing the modified SID/ACT file. For instance, if you modified the `syntax.sid` file for C, then you would need to run 
 
 `bmake -r regen`
 
