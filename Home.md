@@ -6,6 +6,7 @@ TenDRA is a C and C++ compiler. This wiki is for informal content.
 - [People](People)
 - [Status](Status) — what's supported
 - [Things that aren't hardcoded](Things-that-aren't-builtin)
+- [Hacking](Hacking)
 
 Documentation:
 - [Manpages](http://www.tendra.org/man)
