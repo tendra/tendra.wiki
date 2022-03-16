@@ -42,4 +42,4 @@ to say that's covered already.
 
 Things I think are priorities: Up to date OS support, C99, amd64, llvm.
 
-Come say hi on irc.freenode.net #tendra
+Come say hi on irc.libera.chat #tendra
